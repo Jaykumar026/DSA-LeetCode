@@ -1,33 +1,46 @@
-# 🚀 DSA-LeetCode
+# 🚀 DSA & LeetCode
 
-Welcome to my DSA & LeetCode repository.
+> My journey of learning Data Structures and Algorithms through consistent problem solving in C++.
 
-## 👨‍💻 About
+## 📌 About
 
-This repository contains my solutions to LeetCode problems solved in C++.
+This repository contains my solutions to Data Structures and Algorithms problems from LeetCode and other practice platforms.
 
-I am solving at least one problem every day to improve my Data Structures and Algorithms skills.
+I use this repository to strengthen my problem-solving skills, understand core DSA concepts, and prepare for technical interviews.
 
-## 📂 Topics
+## 📚 Topics Covered
 
 - Arrays
 - Strings
-- Linked List
+- Linked Lists
 - Stack
 - Queue
-- Trees
 - Binary Search
-- Graph
+- Trees
+- Graphs
 - Dynamic Programming
 
-## 🎯 Goal
+## 🎯 Goals
 
-- Solve 300+ LeetCode Problems
-- Improve Problem Solving
-- Prepare for Product-Based Companies
+- Solve 300+ DSA problems
+- Build strong problem-solving fundamentals
+- Improve coding and algorithmic thinking
+- Prepare for technical interviews
 
-## 🛠 Language
+## 🛠️ Language
 
 - C++
 
-⭐ If you like this repository, feel free to star it.
+## 📂 Repository Structure
+
+```text
+DSA-LeetCode/
+├── Arrays/
+├── Strings/
+├── LinkedList/
+├── Stack/
+├── Queue/
+├── Trees/
+├── Graph/
+├── DynamicProgramming/
+└── README.md
